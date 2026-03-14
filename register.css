@@ -1,0 +1,33 @@
+body{
+    background-image: url(cup.jpg);
+    background-repeat: no-repeat;
+    background-size: 1600px 750px;
+}
+form{
+    border: solid;
+    width:330px;
+    margin-left: 1000px;
+    margin-top: 20px;
+    background-color:black;
+}
+h1{
+    color:bisque;
+    text-align: center;
+}
+label{
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+input{
+    height: 20px;
+    width: 230px;
+    border-radius: 20px;
+}
+button{
+    height: 30px;
+    width: 150px;
+    background-color: pink;
+    border-radius: 20px;
+    color: grey;
+}

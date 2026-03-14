@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(cake.jpg);
+    background-repeat: no-repeat;
+    background-size: 1600px 700px;
+}
+#text1{
+    color:cornflowerblue;
+    font-size: 60PX;
+    margin-top:20PX ;
+    margin-left: 30PX;
+}
+#text2{
+    color:black ;
+    font-size:30px;
+    margin-top:10px;
+    margin-left:60px;
+}
+button{
+    height:60px ;
+    width:100px ;
+    background-color:antiquewhite;
+}
+button{
+    color:cornflowerblue ;
+    font: ;
+    text-decoration: ;
+    font
+}
